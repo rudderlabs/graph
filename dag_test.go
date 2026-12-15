@@ -4,7 +4,6 @@ import (
 	"fmt"
 	"math/rand"
 	"testing"
-	"time"
 )
 
 func TestDirectedTopologicalSort(t *testing.T) {
@@ -312,8 +311,8 @@ func TestUndirectedTransitiveReduction(t *testing.T) {
 
 func TestVerifyTopologicalSort(t *testing.T) {
 	tests := map[string]struct {
-		vertices      []int
-		edges         []Edge[int]
+		vertices     []int
+		edges        []Edge[int]
 		invalidOrder []int
 	}{
 		"graph with 2 vertices": {
@@ -386,7 +385,7 @@ func TestVerifyTopologicalSort(t *testing.T) {
 			t.Fatalf("%s: failed to construct graph: %s", name, err.Error())
 		}
 
-		var order[] int
+		var order []int
 
 		if len(test.invalidOrder) > 0 {
 			order = test.invalidOrder
@@ -462,7 +461,6 @@ func buildGraph[K comparable, T any](g *Graph[K, T], vertices []T, edges []Edge[
 		return fmt.Errorf("graph must be initialized")
 	}
 
-	rand.Seed(time.Now().UnixNano())
 	rand.Shuffle(len(vertices), func(i, j int) { vertices[i], vertices[j] = vertices[j], vertices[i] })
 
 	for _, vertex := range vertices {
