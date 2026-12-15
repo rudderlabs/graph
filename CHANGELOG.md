@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),  and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.24.1](https://github.com/rudderlabs/graph/compare/v0.24.0...v0.24.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **vuln:** pin and bump action refs (SEC-171) ([#3](https://github.com/rudderlabs/graph/issues/3)) ([ade322d](https://github.com/rudderlabs/graph/commit/ade322de164a3ff3e333fa8b989449ce74ad7b3a))
+
+
+### Miscellaneous
+
+* apply security best practices from step security([#2](https://github.com/rudderlabs/graph/issues/2)) ([f80db8a](https://github.com/rudderlabs/graph/commit/f80db8afb596335f9f1c142ad2a719ace72837cb))
+* declare Go 1.27.5 and add standard CI, Dependabot and release-please ([#6](https://github.com/rudderlabs/graph/issues/6)) ([81a9ac3](https://github.com/rudderlabs/graph/commit/81a9ac3ec058d433f4130121e62d6fbebe0f14bb))
+* **vuln:** zizmor --fix=all findings (SEC-199) ([#4](https://github.com/rudderlabs/graph/issues/4)) ([433f630](https://github.com/rudderlabs/graph/commit/433f630663abed4cea4b342b7ff736e0abb86f43))
+
 ## [0.23.0] - 2023-07-05
 
 **Are you using graph? [Check out the graph user survey](https://forms.gle/MLKUZKMeCRxTfj4v9)**
